@@ -1,0 +1,17 @@
+## Interface: 120000, 120001
+## Title: |cffFFD100Ath|rStats
+## Notes: Stat priorities, enchants, gems, and consumables per spec.|n|cffFFD700/athstats|r to open.
+## Author: Bibidi
+## Version: 1.1.0
+## IconTexture: Interface\AddOns\AthCore\Textures\AthIcon
+## SavedVariables: AthStatsDB
+## SavedVariablesPerCharacter: AthStatsCharDB
+## OptionalDeps: AthCore
+## Category: Athenaeum
+
+Core.lua
+Data\StatsData.lua
+UI\MainFrame.lua
+UI\StatPriorities.lua
+UI\Consumables.lua
+Init.lua
